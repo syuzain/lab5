@@ -1,3 +1,6 @@
-streamlit
-json
-graphviz
+torch
+torchvision
+streamlit>=1.50
+pandas
+numpy
+pillow
